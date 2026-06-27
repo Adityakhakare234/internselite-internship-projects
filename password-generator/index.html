@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Password Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Password Generator</h1>
+    <p>Generate a strong and random password</p>
+
+    <div class="result-box">
+      <input type="text" id="passwordBox" readonly placeholder="Your password">
+      <button id="copyBtn">Copy</button>
+    </div>
+    <p id="copyMsg" class="copy-msg" style="display:none;">Copied to clipboard!</p>
+
+    <div class="setting">
+      <label for="lengthRange">Password Length: <span id="lengthLabel">10</span></label>
+      <input type="range" id="lengthRange" min="4" max="20" value="10">
+    </div>
+
+    <div class="setting">
+      <label><input type="checkbox" id="upperCheck" checked> Include Uppercase Letters</label>
+    </div>
+    <div class="setting">
+      <label><input type="checkbox" id="lowerCheck" checked> Include Lowercase Letters</label>
+    </div>
+    <div class="setting">
+      <label><input type="checkbox" id="numberCheck" checked> Include Numbers</label>
+    </div>
+    <div class="setting">
+      <label><input type="checkbox" id="symbolCheck"> Include Symbols</label>
+    </div>
+
+    <p id="errorMsg" class="error" style="display:none;">Please select at least one option!</p>
+
+    <button id="generateBtn">Generate Password</button>
+
+    <footer class="footer">
+      <p>&copy; 2026 BUILD WITH ADITYA</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

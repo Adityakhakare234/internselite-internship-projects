@@ -1,0 +1,109 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f0f2f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background-color: #ffffff;
+  padding: 30px;
+  width: 350px;
+  border-radius: 8px;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 5px;
+  font-size: 24px;
+}
+
+p {
+  text-align: center;
+  color: #666;
+  font-size: 14px;
+  margin-top: 0;
+}
+
+.result-box {
+  display: flex;
+  margin: 20px 0 5px 0;
+}
+
+#passwordBox {
+  flex: 1;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 4px 0 0 4px;
+}
+
+#copyBtn {
+  padding: 10px 15px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 0 4px 4px 0;
+  cursor: pointer;
+}
+
+#copyBtn:hover {
+  background-color: #45a049;
+}
+
+.copy-msg {
+  color: green;
+  font-size: 13px;
+  margin: 0 0 10px 0;
+}
+
+.setting {
+  margin-bottom: 12px;
+}
+
+.setting label {
+  font-size: 14px;
+  color: #333;
+}
+
+input[type="range"] {
+  width: 100%;
+}
+
+.error {
+  color: red;
+  font-size: 13px;
+}
+
+#generateBtn {
+  width: 100%;
+  padding: 12px;
+  background-color: #2196F3;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+#generateBtn:hover {
+  background-color: #1976D2;
+}
+
+.footer {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.footer p {
+  font-size: 12px;
+  color: #999;
+  margin: 0;
+  letter-spacing: 0.5px;
+}
